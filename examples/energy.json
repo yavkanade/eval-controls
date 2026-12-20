@@ -1,0 +1,12 @@
+{
+  "cap_j": 8000,
+  "methods": ["probe", "direct"],
+  "rows": [
+    {"seed": 1, "method": "probe",  "setup_j": 300, "train_j": 4700, "loss_bpb": 2.50},
+    {"seed": 1, "method": "probe",  "setup_j": 300, "train_j": 8000, "loss_bpb": 2.30},
+    {"seed": 1, "method": "direct", "setup_j": 0,   "train_j": 5000, "loss_bpb": 2.45},
+    {"seed": 1, "method": "direct", "setup_j": 0,   "train_j": 8000, "loss_bpb": 2.40},
+    {"seed": 2, "method": "probe",  "setup_j": 300, "train_j": 7600, "loss_bpb": 2.37},
+    {"seed": 2, "method": "direct", "setup_j": 0,   "train_j": 8000, "loss_bpb": 2.39}
+  ]
+}
